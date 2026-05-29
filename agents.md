@@ -39,3 +39,6 @@
 - 如果環境有 Python，程式碼修改後優先做語法檢查。
 - 如果環境沒有 Python，清楚告知使用者無法在本機驗證。
 - 若修改 Excel 行為，盡量執行腳本或檢查產出的工作簿。
+
+## Git Commit
+- 進行 git commit 時，commit message 先參考 `gitCommit.md` 的格式與規則。
